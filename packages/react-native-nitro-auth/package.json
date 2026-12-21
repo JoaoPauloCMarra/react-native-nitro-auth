@@ -1,6 +1,6 @@
 {
   "name": "react-native-nitro-auth",
-  "version": "0.14.3",
+  "version": "0.14.4",
   "description": "High-performance authentication library for React Native with Google Sign-In, Apple Sign-In, and Microsoft Sign-In support, powered by Nitro Modules (JSI)",
   "main": "lib/commonjs/index.js",
   "module": "lib/module/index.js",
@@ -89,18 +89,18 @@
     "access": "public"
   },
   "devDependencies": {
-    "@react-native/babel-preset": "^0.88.1",
+    "@react-native/babel-preset": "^0.88.2",
     "@testing-library/react": "^16.3.3",
-    "@types/node": "^24.0.0",
-    "expo": "~58.0.26",
+    "@types/node": "^24.19.5",
+    "expo": "~58.1.4",
     "expo-build-properties": "~58.0.12",
     "jest-environment-jsdom": "30.5.2",
     "react": "19.3.0",
-    "react-native": "0.88.1",
+    "react-native": "0.88.2",
     "react-native-nitro-modules": "0.37.2",
     "react-native-svg": "15.16.0",
     "react-native-web": "^0.21.4",
-    "typescript": "^6.0.3"
+    "typescript": "~6.0.3"
   },
   "peerDependencies": {
     "react": "*",
