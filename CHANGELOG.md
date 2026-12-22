@@ -6,6 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Breaking changes are always listed first in each release section.
 
+## [0.14.4] - 2026-12-21
+
+### Breaking changes
+
+- None.
+
+### Compatibility
+
+- Tested with Expo SDK 58 at patch level 58.1.4 (React Native 0.88.2, React 19.3.0).
+- Peer dependency ranges are unchanged.
+
+### Changed
+
+- The installed library code is unchanged from 0.14.3. The native sources, generated Nitro bindings, compiled JavaScript, type declarations and Expo config plugin are the same. In the npm package, only `README.md`, `CHANGELOG.md` and the version and development dependencies in `package.json` differ.
+- The development and example dependency baseline moves to `expo` 58.1.4, `expo-router` 58.1.1, React Native 0.88.2, `react-native-screens` 4.31.0, `react-native-worklets` 0.13.3 and `react-native-builder-bob` 0.44.2. `react-native-nitro-modules` and `nitrogen` stay at 0.37.2.
+
 ## [0.14.3] - 2026-11-18
 
 ### Breaking changes
