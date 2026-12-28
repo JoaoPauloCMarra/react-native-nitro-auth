@@ -799,7 +799,7 @@ The native package gate and Expo example use React Native `0.88.2`. The
 consumer against React Native `0.87.0`'s default type entry. The consumer
 checks import and require declarations for the root and both button subpaths;
 that compatibility check does not change the runtime baseline. Expo SDK
-`58.1.4` selects React Native `0.88.2`; do not override it in an Expo app.
+`58.1.5` selects React Native `0.88.2`; do not override it in an Expo app.
 
 Package peer ranges: `react-native >=0.77.0`,
 `react-native-nitro-modules >=0.37.0 <0.38.0`, and optional `expo >=53.0.0`,
