@@ -1,12 +1,12 @@
 const projectRoot = import.meta.dir + "/..";
 
 const expectedVersions = {
-  expo: "~58.1.4",
+  expo: "~58.1.5",
   "expo-asset": "~58.0.21",
   "expo-build-properties": "~58.0.12",
   "expo-constants": "~58.0.16",
-  "expo-linking": "~58.0.17",
-  "expo-router": "~58.1.1",
+  "expo-linking": "~58.0.18",
+  "expo-router": "~58.1.2",
   nitrogen: "0.37.2",
   react: "19.3.0",
   "react-dom": "19.3.0",

@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Breaking changes are always listed first in each release section.
 
+## [0.14.5] - 2026-12-28
+
+### Breaking changes
+
+- None.
+
+### Changed
+
+- Updated the example to Expo 58.1.5 and Expo Router 58.1.2. The example keeps React Native 0.88.2 and React 19.3.0.
+- Updated Expo Linking to 58.0.18 so web links preserve query values with spaces and special characters.
+
 ## [0.14.4] - 2026-12-21
 
 ### Breaking changes
